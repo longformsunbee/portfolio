@@ -142,8 +142,8 @@ body {
     right: 0;
     bottom: 0;
     background-image: 
-        linear-gradient(135deg, rgba(102, 126, 234, 0.8) 0%, rgba(118, 75, 162, 0.8) 100%),
-        url('https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80');
+        linear-gradient(135deg, rgba(0, 0, 0, 0.75) 0%, rgba(30, 30, 30, 0.7) 50%, rgba(60, 60, 60, 0.65) 100%),
+        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=2072&q=80');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -157,8 +157,8 @@ body {
     right: 0;
     bottom: 0;
     background: 
-        radial-gradient(circle at 20% 50%, rgba(0, 0, 0, 0.2) 0%, transparent 50%),
-        radial-gradient(circle at 80% 80%, rgba(0, 0, 0, 0.2) 0%, transparent 50%);
+        radial-gradient(circle at 20% 50%, rgba(0, 0, 0, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(40, 40, 40, 0.3) 0%, transparent 50%);
     z-index: 1;
 }
 
@@ -286,7 +286,7 @@ body {
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 1rem;
-    color: var(--text-dark);
+    color: #000000;
 }
 
 .section-subtitle {
@@ -335,15 +335,30 @@ body {
 }
 
 .project-1 {
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background-image: 
+        linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(30, 30, 30, 0.65) 50%, rgba(60, 60, 60, 0.6) 100%),
+        url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .project-2 {
-    background: linear-gradient(135deg, #f093fb, #f5576c);
+    background-image: 
+        linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(30, 30, 30, 0.65) 50%, rgba(60, 60, 60, 0.6) 100%),
+        url('https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2339&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .project-3 {
-    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    background-image: 
+        linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(30, 30, 30, 0.65) 50%, rgba(60, 60, 60, 0.6) 100%),
+        url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .project-overlay {
@@ -415,7 +430,7 @@ body {
 /* Contact Section */
 .contact {
     padding: 100px 0;
-    background: var(--bg-white);
+    background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 50%, #ede9fe 100%);
 }
 
 .contact-wrapper {
@@ -447,9 +462,10 @@ body {
 }
 
 .contact-form {
-    background: var(--bg-light);
+    background: rgba(255, 255, 255, 0.9);
     padding: 2.5rem;
     border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.1);
 }
 
 .form-group {
